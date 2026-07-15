@@ -1,0 +1,9 @@
+**/.git
+**/bin
+**/obj
+**/tests
+**/.vs
+**/*.user
+**/.dockerignore
+**/docker-compose*.yml
+**/*.md
